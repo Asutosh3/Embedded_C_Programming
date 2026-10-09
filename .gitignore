@@ -1,0 +1,11 @@
+*.obj
+*.o
+*.hex
+*.bin
+*.elf
+*.lst
+*.m51
+*.uvguix.*
+*.bak
+Listings/
+Objects/
